@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Profile Card</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: #fcfcfc;
+            font-family: Arial, sans-serif;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 40px 15px;
+        }
+
+   
+        .heading {
+            background-color: #f4f4f5;
+            color: white;
+            padding: 12px 25px;
+            border-radius: 8px;
+            margin-bottom: 25px;
+        }
+
+     
+        .profile-card {
+            width: 350px;
+            background-color: #d3dada;
+            padding: 25px;
+            border-radius: 15px;
+            text-align: center;
+          
+        }
+
+       
+        .profile-img {
+            width: 150px;
+            height: 150px;
+            object-fit: cover;
+            border-radius: 12px;
+            margin-bottom: 15px;
+        }
+
+       
+        .name {
+            background-color: #232349;
+            color: white;
+            padding: 10px;
+            border-radius: 6px;
+            margin-bottom: 20px;
+        }
+
+       
+        .details {
+            text-align: left;
+            margin-bottom: 20px;
+        }
+
+        .details p {
+            margin: 15px 0;
+            color: #444;
+            font-size: 15px;
+        }
+
+       
+        .about {
+            background-color: #dde0e1;
+            padding: 15px;
+            border-radius: 8px;
+        }
+
+        .about111 h3 {
+            color: #333;
+            margin-bottom: 10px;
+        }
+
+        .about1 p {
+            color: #555;
+            line-height: 1.5;
+        }
+
+       
+        
+        .about1 h3{
+            background-color: #4394af;
+            color: #333;
+            padding: 10px;
+            border-radius: 8px;
+            border: 1px solid #ccc;
+            
+        }
+        button {
+            background-color: #4394af;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;}
+            button:hover {
+            transition: 0.3s;
+            transform: scale(1.1);
+            background-color: #fdefef;
+        }
+    </style>
+</head>
+
+<body>
+
+  
+
+    <div class="profile-card">
+
+        <img src="photo.jpg"
+             alt="Student Photo" class="profile-img">
+
+        <h2 class="name">DEVRAJ SINGH</h2>
+
+        <div class="details">
+            <p> Student ID: 12345</p>
+            <p> Branch: CSE</p>
+            <p> Email: devraj@example.com</p>
+        </div>
+
+
+        <div class="about1">
+            <h3><button>About Me</button></h3>
+            <div class="helo">
+            <p>
+                Passionate about coding and
+                learning new technologies.
+            </p></div>
+        </div>
+
+    </div>
+
+</body>
+</html>
